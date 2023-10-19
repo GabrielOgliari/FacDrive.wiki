@@ -29,6 +29,7 @@ O cliente só necessitará de um smartphone e uma comunicação com a internet.
 
 ## Definições e siglas
 caroneiro = quem pega a carona 
+
 motorista = quem da a carona 
 
 
@@ -94,6 +95,14 @@ motorista = quem da a carona
 
 
 
+
+# Análise de UCP 
+
+
+# Referências 
+IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications. 
+
+IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes  — Requirements engineering. 
 
 
 
