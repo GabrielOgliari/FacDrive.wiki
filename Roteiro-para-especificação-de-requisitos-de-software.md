@@ -40,7 +40,30 @@ O FacDrive opera de forma intuitiva e simplificada. Na inicialização, o usuár
 
 
 ## Funções do produto 
+**R.1 - Registro e Verificão**
+* O indivíduo interessado procede ao download da aplicação e seleciona a categoria de registro desejada: seja como condutor ou passageiro. Este fornece informações pessoais, comprovação de vínculo com uma instituição de ensino superior e, no caso dos condutores, detalhes do veículo e habilitação para dirigir. Posteriormente, o sistema realiza a verificação dos documentos submetidos. Após a aprovação, o perfil do usuário é ativado.
 
+**R.2 - Definição de Rota**
+* Os indivíduos que oferecem carona estabelecem sua rota principal, que se estende desde a instituição de ensino até sua residência ou qualquer outro destino de frequência regular. Esta rota é inalterável e qualquer modificação na mesma só pode ser efetuada mediante aprovação prévia.
+
+**R.3 - Busca e Matches**
+* Os passageiros em potencial buscam por motoristas disponíveis. O algoritmo prioriza as combinações com base na proximidade da rota principal do motorista ao destino do passageiro. Uma lista de motoristas é apresentada ao passageiro, contendo detalhes como a tarifa, o tempo estimado de desvio e outras informações pertinentes. O passageiro tem a opção de enviar um pedido de carona a um motorista específico.
+
+**R.4 - Confirmação e Pagamento**
+* Os indivíduos que oferecem caronas, recebem solicitações de carona. Eles têm a prerrogativa de aceitar ou recusar essas solicitações. No caso de aceitação, um contrato digital é estabelecido, detalhando o destino acordado e a taxa correspondente.
+O pagamento da taxa é realizado pelo indivíduo que recebe a carona, por meio do aplicativo. A taxa é então dividida, com uma porção destinada ao caronante e a outra à plataforma que facilita a transação.
+
+**R.5 - Durante a Carona**
+* Para fins de segurança, ambas as partes possuem a prerrogativa de acionar a funcionalidade de gravação de áudio. Ademais, um sistema de navegação sofisticado guia o motorista ao longo de sua rota, fornecendo indicações precisas para o desvio necessário ao destino do passageiro.
+
+**R.6 - Conclusão da Carona e Feedback**
+* Após o passageiro ser conduzido ao seu destino, é concedida a ambos os usuários a alternativa de avaliar reciprocamente. As avaliações e comentários contribuem para a construção de reputações dentro do aplicativo, orientando assim futuras correspondências.
+
+**R.7 - Sistema de Recompensa**
+* Os condutores acumulam pontos a cada viagem realizada. Estes pontos, posteriormente, podem ser trocados por uma variedade de benefícios, descontos ou até mesmo convertidos em dinheiro.
+
+**R.8 - Suporte e Resolução de Conflitos**
+* Um assistente virtual, fundamentado em Inteligência Artificial, encontra-se à disposição para responder a perguntas frequentes e fornecer suporte básico. Situações de maior complexidade são direcionadas para a assistência de um profissional humano.
 
 
 ## Características dos usuários 
