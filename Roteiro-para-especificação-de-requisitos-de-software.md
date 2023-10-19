@@ -5,7 +5,7 @@
 
 
 #  Projeto realizado por:
-Gabriel Ogliari Roncato, 
+Gabriel Ogliari Roncato,
 
 Vitor Franz Dalberto, 
 
@@ -13,29 +13,26 @@ Rafael Kramer da Silva,
 
 Rafael Rodegheri Colaço, 
 
-Alexandre.
+Alexandre Langa.
 
 # Introdução
 O desafio diário de deslocamento entre casa e universidade é uma realidade para muitos estudantes. Visando simplificar e tornar essa jornada mais econômica, está em desenvolvimento o FacDrive. Este projeto tem como propósito conectar estudantes que possuem veículo com aqueles que não têm, facilitando o trajeto de ambos. A ideia central não é gerar lucro para os motoristas, mas permitir que compartilhem os custos operacionais do veículo, proporcionando, ao mesmo tempo, uma alternativa de transporte mais acessível para outros estudantes.
 
-
 ## Plataforma de desenvolvimento
 Será essencial alocar uma instância em uma plataforma de nuvem para atuar como servidor. Quanto ao aplicativo em si, ainda estamos avaliando qual linguagem e tecnologia seriam mais adequadas para o seu desenvolvimento.
 
-
 ## Plataforma de operação
 O usuário precisará apenas de um smartphone com acesso à internet.
-
 
 ## Definições e siglas
 Estudante-Caronista: Quem solicita a carona.
 Estudante-Motorista: Quem oferece a carona.
 
 ## Perspectiva do produto 
-
+O FacDrive é uma plataforma destinada à comunidade acadêmica, visando otimizar o deslocamento de estudantes e professores entre casa e universidade. Estudante-Motoristas oferecem caronas, enquanto Estudante-Caronistas as procuram. Com um foco na segurança e confiança, todos os usuários passam por uma verificação de afiliação com a instituição. Além de promover economia ao dividir custos, a plataforma incentiva uma mobilidade mais sustentável, reduzindo a quantidade de veículos em circulação. O objetivo é não apenas facilitar a locomoção, mas também estreitar relações dentro do ambiente acadêmico.
 
 ### Modos de operação
-
+O FacDrive opera de forma intuitiva e simplificada. Na inicialização, o usuário escolhe seu perfil: Estudante-Motorista ou Estudante-Caronista. Estudante-Motoristas cadastram suas rotas habituais, enquanto Estudante-Caronistas inserem seus destinos típicos. Quando um Estudante-Caronista busca por uma carona, o sistema identifica e sugere os Estudante-Motoristas cujas rotas se alinham mais proximamente com o destino solicitado. Após a confirmação de ambas as partes, a carona é marcada, e o pagamento é processado digitalmente. Ao final de cada trajeto, há uma opção para avaliação mútua, fomentando um ambiente de confiabilidade e feedback contínuo na plataforma.
 
 
 ### Requisitos de adaptação ao ambiente 
