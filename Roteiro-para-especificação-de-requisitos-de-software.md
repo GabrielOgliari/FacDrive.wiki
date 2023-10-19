@@ -134,6 +134,8 @@ Nosso objetivo é que qualquer pessoa possa usar o FacDrive sem nenhum problema.
 
 ![image](https://github.com/GabrielOgliari/AbexII/assets/135643864/9ef61df4-c905-4de4-86fe-cf454fb6ffcf)
 
+O documento anexado apresenta um diagrama BPMN. Apesar de não ser tradicionalmente parte da engenharia de requisitos, optamos por incluí-lo neste material devido ao seu desenvolvimento durante a aula de ABEX II desta disciplina.
+
 ![image](https://github.com/GabrielOgliari/AbexII/assets/135643864/64f761c7-2a51-48c8-9cbf-8debe9bf7886)
 
 # Referências 
