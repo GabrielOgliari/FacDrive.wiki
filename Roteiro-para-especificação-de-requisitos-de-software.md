@@ -16,24 +16,20 @@ Rafael Rodegheri Colaço,
 Alexandre.
 
 # Introdução
-A ideia é facilitar o deslocamento dos estudantes até a faculdade e da faculdade para suas casas após as aulas. Para isso surgiu a ideia do **FacDrive** para aproximar os estudantes que tem carro dos que não tem, o objetivo não é dar lucro para quem direge apenas ajudar com os custos do veiculo e assim também ajudar quem precisa ir até a faculdade por um baixo custo.
+O desafio diário de deslocamento entre casa e universidade é uma realidade para muitos estudantes. Visando simplificar e tornar essa jornada mais econômica, está em desenvolvimento o FacDrive. Este projeto tem como propósito conectar estudantes que possuem veículo com aqueles que não têm, facilitando o trajeto de ambos. A ideia central não é gerar lucro para os motoristas, mas permitir que compartilhem os custos operacionais do veículo, proporcionando, ao mesmo tempo, uma alternativa de transporte mais acessível para outros estudantes.
 
 
 ## Plataforma de desenvolvimento
-Será necessário uma instancia em alguma plataforma de nuvem para servir como servidor e tembém o aplicativo em si que ainda não foi definido qual seria a melhor linguem e tecnologia para seu desenvolvimento. 
+Será essencial alocar uma instância em uma plataforma de nuvem para atuar como servidor. Quanto ao aplicativo em si, ainda estamos avaliando qual linguagem e tecnologia seriam mais adequadas para o seu desenvolvimento.
 
 
 ## Plataforma de operação
-O cliente só necessitará de um smartphone e uma comunicação com a internet. 
+O usuário precisará apenas de um smartphone com acesso à internet.
 
 
 ## Definições e siglas
-caroneiro = quem pega a carona 
-
-motorista = quem da a carona 
-
-
-
+Estudante-Caronista: Quem solicita a carona.
+Estudante-Motorista: Quem oferece a carona.
 
 ## Perspectiva do produto 
 
