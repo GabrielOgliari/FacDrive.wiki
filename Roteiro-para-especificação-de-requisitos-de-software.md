@@ -16,16 +16,20 @@ Rafael Colaço,
 Alexandre.
 
 # Introdução
-O objetivo deste roteiro é descrever as etapas necessárias para elicitação de requisitos (EL), em  um projeto de desenvolvimento de software. Ao final da disciplina, a equipe pode avaliar a  viabilidade de projeto de software. 
+A ideia é facilitar o deslocamento dos estudantes até a faculdade e da faculdade para suas casas após as aulas. Para isso surgiu a ideia do **FacDrive** para aproximar os estudantes que tem carro dos que não tem, o objetivo não é dar lucro para quem direge apenas ajudar com os custos do veiculo e assim também ajudar quem precisa ir até a faculdade por um baixo custo.
 
 
 ## Plataforma de desenvolvimento
+Será necessário uma instancia em alguma plataforma de nuvem para servir como servidor e tembém o aplicativo em si que ainda não foi definido qual seria a melhor linguem e tecnologia para seu desenvolvimento. 
 
 
 ## Plataforma de operação
+O cliente só necessitará de um smartphone e uma comunicação com a internet. 
 
 
 ## Definições e siglas
+caroneiro = quem pega a carona 
+motorista = quem da a carona 
 
 
 
@@ -34,3 +38,62 @@ O objetivo deste roteiro é descrever as etapas necessárias para elicitação d
 
 
 ## Modos de operação 
+
+
+### Requisitos de adaptação ao ambiente 
+
+
+## Funções do produto 
+
+
+## Características dos usuários 
+
+
+## Restrições 
+
+
+## Hipóteses de trabalho 
+
+# Requisitos específicos
+
+## Interfaces externas 
+
+### Visão geral 
+
+
+## Requisitos funcionais 
+### Diagramas de casos de uso 
+
+
+### Fluxos dos casos de uso 
+
+
+
+### Restrições ao desenho
+
+
+
+### Atributos de Qualidade 
+
+
+
+## Objetos/Classes 
+### Modelo Conceitual 
+
+
+
+### DSS – Diagramas de Sequência do Sistema 
+
+
+
+### Contratos (das Operações do DSS) 
+
+
+
+### Classes de Implementação
+
+
+
+
+
+
