@@ -35,54 +35,70 @@ motorista = quem da a carona
 
 
 
-## Perspectiva do produto
+## Perspectiva do produto 
 
 
-## Modos de operação 
+### Modos de operação
+
 
 
 ### Requisitos de adaptação ao ambiente 
 
 
+
 ## Funções do produto 
+
 
 
 ## Características dos usuários 
 
 
+
 ## Restrições 
+
 
 
 ## Hipóteses de trabalho 
 
+
+
 # Requisitos específicos
-
 ## Interfaces externas 
-
 ### Visão geral 
 
 
-## Requisitos funcionais 
+
 ### Diagramas de casos de uso 
+
 
 
 ### Fluxos dos casos de uso 
 
 
 
-### Restrições ao desenho
+### Requisitos de desempenho 
 
 
 
+### Requisitos de dados persistentes 
+
+
+
+### Restrições ao desenho 
+
+
+ 
 ### Atributos de Qualidade 
 
 
 
 ## Objetos/Classes 
+
+
 ### Modelo Conceitual 
 
 
-
+ 
 ### DSS – Diagramas de Sequência do Sistema 
 
 
@@ -90,19 +106,16 @@ motorista = quem da a carona
 ### Contratos (das Operações do DSS) 
 
 
-
 ### Classes de Implementação
-
 
 
 
 # Análise de UCP 
 
 
+
 # Referências 
 IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications. 
 
 IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes  — Requirements engineering. 
-
-
 
