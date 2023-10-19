@@ -44,7 +44,7 @@ O FacDrive opera de forma intuitiva e simplificada. Na inicialização, o usuár
 
 
 ## Características dos usuários 
-
+Nosso objetivo é que qualquer pessoa possa usar o FacDrive sem nenhum problema. Uma função que estará presente no app, servirá como uma forma de unir as pessoas baseadas em gostos pessoais, preferências e estilos. O usuário irá adicionar suas características e gostos ao seu perfil, o app irá automaticamente fazer uma busca de outras pessoas que possuem preferências semelhantes, criando assim um ambiente mais amigável e unificado.
 
 
 ## Restrições 
