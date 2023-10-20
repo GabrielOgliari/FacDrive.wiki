@@ -36,11 +36,33 @@ O FacDrive opera de forma intuitiva e simplificada. Na inicialização, o usuár
 
 
 ### Requisitos de adaptação ao ambiente 
+**Interface do Usuário (UI)**
+* A interface do usuário deve ser intuitiva e fácil de usar. Deve ser responsiva, o que significa que deve se adaptar automaticamente ao tamanho da tela do dispositivo do usuário, seja ele um desktop, tablet ou smartphone.
 
+**Autenticação**
+* O aplicativo deve ter um sistema de autenticação robusto. Os estudantes devem ser capazes de se registrar e fazer login usando suas credenciais universitárias.
+
+**Pesquisa e Filtragem**
+* Os estudantes devem ser capazes de pesquisar e filtrar caronas com base em vários critérios, como localização, horário, preferências de companhia de viagem, etc.
+
+**Sistema de Avaliação**
+* Um sistema de avaliação para motoristas e passageiros pode ajudar a construir uma comunidade segura e confiável.
+
+**Notificações**
+* Os usuários devem receber notificações em tempo real sobre atualizações de status da carona, como confirmações de reserva, chegada do motorista, etc.
+
+**Suporte Multi-Idioma**
+* Como as universidades costumam ter estudantes internacionais, o suporte para vários idiomas pode ser uma característica importante.
+
+**Integração com Mapas**
+* A integração com serviços de mapas pode ajudar os usuários a visualizar rotas, estimar tempos de viagem e acompanhar a localização em tempo real.
+
+**Privacidade e Segurança**
+* Os dados dos usuários devem ser protegidos com criptografia adequada. Além disso, os recursos de privacidade, como a capacidade de ocultar detalhes específicos do perfil, podem ser importantes para alguns usuários.
 
 
 ## Funções do produto 
-**R.1 - Registro e Verificão**
+**R.1 - Registro e Verificação**
 * O indivíduo interessado procede ao download da aplicação e seleciona a categoria de registro desejada: seja como condutor ou passageiro. Este fornece informações pessoais, comprovação de vínculo com uma instituição de ensino superior e, no caso dos condutores, detalhes do veículo e habilitação para dirigir. Posteriormente, o sistema realiza a verificação dos documentos submetidos. Após a aprovação, o perfil do usuário é ativado.
 
 **R.2 - Definição de Rota**
