@@ -35,7 +35,7 @@ O projeto FacDrive irá necessitar dos seguintes requisitos para seu ambiente de
 ## Plataforma de operação
 A plataforma de operação é o ambiente no qual o sistema ou aplicativo será executado. O sistema de gerenciamento de sorteios se beneficiará das seguintes características:
 
-> Hardware: Processador Snapdragon 668 ou superior, 3 GB de RAM. Sistema operacional: Android, IOS. Navegador Web: Google Chrome, Safari.
+> Hardware: Processador Snapdragon 439 ou superior, 2 GB de RAM ou superior. Sistema operacional: Android, IOS. Navegador Web: Google Chrome, Safari.
 
 ## Definições e siglas
 **Estudante-Passageiro:** O Estudante-Passageiro é uma pessoa que irá ser o passageiro do Estudante-Motorista.
