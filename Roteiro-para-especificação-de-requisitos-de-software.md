@@ -16,17 +16,34 @@ Rafael Rodegheri Colaço,
 Alexandre Langa.
 
 # Introdução
-O desafio diário de deslocamento entre casa e universidade é uma realidade para muitos estudantes. Visando simplificar e tornar essa jornada mais econômica, está em desenvolvimento o FacDrive. Este projeto tem como propósito conectar estudantes que possuem veículo com aqueles que não têm, facilitando o trajeto de ambos. A ideia central não é gerar lucro para os motoristas, mas permitir que compartilhem os custos operacionais do veículo, proporcionando, ao mesmo tempo, uma alternativa de transporte mais acessível para outros estudantes.
+O deslocamento diário entre casa e universidade é um desafio enfrentado por muitos estudantes. Para simplificar e tornar essa jornada mais econômica, está em desenvolvimento o `FacDrive`. O objetivo deste projeto é conectar estudantes que possuem veículo com aqueles que não têm, facilitando o trajeto de ambos. A ideia central não é gerar lucro para os motoristas, mas permitir que compartilhem os custos operacionais do veículo, proporcionando, ao mesmo tempo, uma alternativa de transporte mais acessível para outros estudantes.
+
+O `FacDrive` é uma iniciativa que visa tornar o transporte mais acessível e econômico para estudantes. A plataforma conecta motoristas e passageiros que compartilham o mesmo trajeto, permitindo que os custos operacionais do veículo sejam divididos entre eles. Dessa forma, os motoristas podem economizar dinheiro em combustível e manutenção do veículo, enquanto os passageiros podem economizar em transporte público ou táxi.
+
+Embora a ideia de compartilhar caronas não seja nova, o `FacDrive` tem como objetivo tornar esse processo mais fácil e seguro para os estudantes. A plataforma permite que os usuários se conectem com outros estudantes da mesma universidade ou faculdade, garantindo que eles tenham algo em comum desde o início. Além disso, a plataforma oferece recursos de segurança, como verificação de antecedentes criminais dos motoristas e avaliações dos usuários.
+
+O `FacDrive` é uma iniciativa promissora que pode ajudar a tornar o transporte mais acessível e econômico para estudantes. Se você é um estudante que enfrenta desafios diários de transporte, vale a pena conferir essa plataforma.
 
 ## Plataforma de desenvolvimento
-Será essencial alocar uma instância em uma plataforma de nuvem para atuar como servidor. Quanto ao aplicativo em si, ainda estamos avaliando qual linguagem e tecnologia seriam mais adequadas para o seu desenvolvimento.
+O projeto FacDrive irá necessitar dos seguintes requisitos para seu ambiente de desenvolvimento.
+
+**Hardware:** Computador equipado com um sistema operacional com interface gráfica(Windows, MacOS, Ubuntu) com 16 a 64 gigas de memória ram, um processador com GHz superior a 2.4GHz. 
+
+**Typescript**
+> IDE: Visual Studio Code. Frameworks: React Native,  ambos para desenvolvimento web. Gerenciador de pacotes: Yarn. Banco de Dados: Postgresql versão < 14.
+
+**Node.JS**
+> IDE: Visual Studio Code. Frameworks: Express.js. Gerenciador de pacotes: Yarn. Banco de dados: Postgresql versão < 14. 
 
 ## Plataforma de operação
-O usuário precisará apenas de um smartphone com acesso à internet.
+A plataforma de operação é o ambiente no qual o sistema ou aplicativo será executado. O sistema de gerenciamento de sorteios se beneficiará das seguintes características:
+
+> Hardware: Processador Snapdragon 668 ou superior, 3 GB de RAM. Sistema operacional: Android, IOS. Navegador Web: Google Chrome, Safari.
 
 ## Definições e siglas
-Estudante-Caronista: Quem solicita a carona.
-Estudante-Motorista: Quem oferece a carona.
+**Estudante-Passageiro:** O Estudante-Passageiro é uma pessoa que irá ser o passageiro do Estudante-Motorista.
+
+**Estudante-Motorista:** O Estudante-Motorista é a pessoa que oferecerá uma carona para o Estudante-Passageiro.
 
 ## Perspectiva do produto 
 O FacDrive é uma plataforma destinada à comunidade acadêmica, visando otimizar o deslocamento de estudantes e professores entre casa e universidade. Estudante-Motoristas oferecem caronas, enquanto Estudante-Caronistas as procuram. Com um foco na segurança e confiança, todos os usuários passam por uma verificação de afiliação com a instituição. Além de promover economia ao dividir custos, a plataforma incentiva uma mobilidade mais sustentável, reduzindo a quantidade de veículos em circulação. O objetivo é não apenas facilitar a locomoção, mas também estreitar relações dentro do ambiente acadêmico.
@@ -108,7 +125,72 @@ Nosso objetivo é que qualquer pessoa possa usar o FacDrive sem nenhum problema.
 
 ### Diagramas de casos de uso 
 
+### **1. Oferecer carona (Para a Universidade)**
 
+**Ator Principal:** Estudante-Motorista
+
+**Pré-condições:** Estar cadastrado e logado no sistema.
+
+_**Fluxo Principal:**_
+
+* O Estudante-Motorista seleciona a opção para oferecer carona.
+Ele insere as informações sobre sua rota, incluindo ponto de partida, destino (universidade) e horário de saída.
+O sistema calcula e exibe a tarifa sugerida, baseada no custo do combustível e desgaste do veículo, assegurando uma divisão justa dos custos.
+O Estudante-Motorista confirma os detalhes e disponibiliza a carona no sistema.
+Pós-condições: A carona está disponível para ser reservada por Estudantes-Caronistas.
+
+### **2. Buscar Carona:**
+
+**Ator Principal:** Estudante-Caronista
+
+**Pré-condições:** Estar cadastrado e logado no sistema.
+
+_**Fluxo Principal:**_
+
+* O Estudante-Caronista seleciona a opção para buscar carona.
+Ele insere as informações sobre seu destino e horário preferido.
+O sistema lista as caronas disponíveis que atendem às suas preferências.
+O Estudante-Caronista escolhe uma carona e solicita a reserva.
+O sistema notifica o Estudante-Motorista sobre a solicitação de reserva.
+Pós-condições: O Estudante-Motorista é notificado e aguarda para responder à solicitação.
+
+
+### **3. Aceitar/Recusar Solicitação de Carona:**
+
+**Ator Principal:** Estudante-Motorista
+
+**Pré-condições:** Ter recebido uma solicitação de carona.
+
+_**Fluxo Principal:**_
+
+* O Estudante-Motorista analisa a solicitação recebida.
+Ele decide aceitar ou recusar a solicitação.
+Se aceitar, a tarifa é processada, e os detalhes são confirmados para ambos os usuários.
+O sistema notifica o Estudante-Caronista sobre a decisão.
+Pós-condições: Se aceito, a carona é marcada. Se recusado, o Estudante-Caronista é notificado para que possa buscar outras opções.
+
+### **Considerações Adicionais:**
+
+**Motorista Principal e Motoristas de Reserva:**
+*  O sistema permite a designação de um ou mais Estudantes-Motoristas como "Motoristas Principais", que são a primeira opção para caronas regulares e programadas.
+Motoristas de reserva podem ser designados para casos de imprevistos ou indisponibilidade dos Motoristas Principais.
+
+**Segurança durante a Carona:**
+* Implementação de um botão de pânico no aplicativo que pode ser acionado em caso de emergência.
+Sistema de verificação em duas etapas antes de iniciar a viagem, garantindo que o motorista e o passageiro confirmem um ao outro.
+Opção de compartilhar a rota em tempo real com contatos de confiança.
+
+**Processamento de Pagamentos:**
+* A tarifa será automaticamente descontada do cartão de crédito associado à conta do Estudante-Caronista.
+O sistema processará o pagamento e transferirá a parte devida ao Estudante-Motorista, garantindo transparência e segurança na transação.
+
+**Integração com Mapas e Navegação:**
+* Integração com serviços de mapas consolidados e confiáveis para fornecer instruções precisas e atualizações de tráfego em tempo real.
+Opções de navegação otimizadas para a rota mais eficiente, levando em consideração as condições do tráfego.
+
+**Avaliação e Feedback:**
+* Sistema de avaliação mútua pós-viagem, onde tanto o Estudante-Motorista quanto o Estudante-Caronista podem avaliar um ao outro.
+Feedbacks e avaliações são monitorados para assegurar um ambiente seguro e respeitoso.
 
 ### Fluxos dos casos de uso 
 
