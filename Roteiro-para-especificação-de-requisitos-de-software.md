@@ -1,5 +1,6 @@
 # **FacDrive**
-![image](https://github.com/GabrielOgliari/AbexII/assets/135643864/55ad7e0d-e382-47f9-b791-f7caa6ac2e17)
+
+![DALL·E 2023-10-26 20 01 24 - Vector app icon-style logo with a clear and full display of the text 'FacDrive' in a modern and readable font  Incorporate the chic car icon and the t](https://github.com/GabrielOgliari/AbexII/assets/135643864/4d8c4dc5-e714-4c2e-b32f-777afb165d67)
 
 #  Projeto realizado por:
 Gabriel Ogliari Roncato,
