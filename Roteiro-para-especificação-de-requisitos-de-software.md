@@ -1,6 +1,9 @@
 # **FacDrive**
 
+<div style={{ height: "200px", width: "200px"}}>
 ![DALL·E 2023-10-26 20 01 24 - Vector app icon-style logo with a clear and full display of the text 'FacDrive' in a modern and readable font  Incorporate the chic car icon and the t](https://github.com/GabrielOgliari/AbexII/assets/135643864/4d8c4dc5-e714-4c2e-b32f-777afb165d67)
+</div>
+
 
 #  Projeto realizado por:
 Gabriel Ogliari Roncato,
