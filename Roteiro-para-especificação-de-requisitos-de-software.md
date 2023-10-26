@@ -20,7 +20,7 @@ O deslocamento diário entre casa e universidade é um desafio enfrentado por mu
 
 O `FacDrive` é uma iniciativa que visa tornar o transporte mais acessível e econômico para estudantes. A plataforma conecta motoristas e passageiros que compartilham o mesmo trajeto, permitindo que os custos operacionais do veículo sejam divididos entre eles. Dessa forma, os motoristas podem economizar dinheiro em combustível e manutenção do veículo, enquanto os passageiros podem economizar em transporte público ou táxi.
 
-Embora a ideia de compartilhar caronas não seja nova, o `FacDrive` tem como objetivo tornar esse processo mais fácil e seguro para os estudantes. A plataforma permite que os usuários se conectem com outros estudantes da mesma universidade ou faculdade, garantindo que eles tenham algo em comum desde o início. Além disso, a plataforma oferece recursos de segurança, como verificação de antecedentes criminais dos motoristas e avaliações dos usuários.
+Embora a ideia de compartilhar caronas não seja nova, o `FacDrive` tem como objetivo tornar esse processo mais fácil e seguro para os estudantes. A plataforma permite que os usuários se conectem com outros estudantes da mesma universidade ou faculdade, garantindo que eles tenham algo em comum desde o início. Além disso, a plataforma oferece recursos de segurança, como verificação de credenciais dos motoristas e avaliações dos usuários.
 
 O `FacDrive` é uma iniciativa promissora que pode ajudar a tornar o transporte mais acessível e econômico para estudantes. Se você é um estudante que enfrenta desafios diários de transporte, vale a pena conferir essa plataforma.
 
