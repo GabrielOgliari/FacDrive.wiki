@@ -1,8 +1,5 @@
 # **FacDrive**
-![_e6929ed7-bce0-4812-ad2b-243ccd14c28a (1)](https://github.com/GabrielOgliari/AbexII/assets/125907742/991b1d44-657c-43df-960a-8e7284435c2d)
-
-
-
+![image](https://github.com/GabrielOgliari/AbexII/assets/135643864/55ad7e0d-e382-47f9-b791-f7caa6ac2e17)
 
 #  Projeto realizado por:
 Gabriel Ogliari Roncato,
