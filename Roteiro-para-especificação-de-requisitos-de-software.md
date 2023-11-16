@@ -189,9 +189,69 @@ Opções de navegação otimizadas para a rota mais eficiente, levando em consid
 * Sistema de avaliação mútua pós-viagem, onde tanto o Estudante-Motorista quanto o Estudante-Caronista podem avaliar um ao outro.
 Feedbacks e avaliações são monitorados para assegurar um ambiente seguro e respeitoso.
 
-### Fluxos dos casos de uso 
+## Fluxos dos casos de uso 
 
+### Caso de Uso 1: Oferecer Carona (Para a Universidade)
 
+Ator Principal: Estudante-Motorista
+
+Fluxo de Eventos:
+
+**Pré-condições**
+
+* Estar cadastrado e logado no sistema
+
+**Fluxo Principal:**
+
+* Estudante-Motorista seleciona "Oferecer Carona".
+* Insere informações da rota: ponto de partida, destino (universidade) e horário de saída.
+* O sistema calcula e exibe a tarifa sugerida.
+* Confirma os detalhes e disponibiliza a carona no sistema.
+
+**Pós-condições:**
+
+* Carona disponível para reserva por Estudantes-Caronistas.
+
+### Caso de Uso 2: Buscar Carona
+
+Ator Principal: Estudante-Caronista
+
+Fluxo de Eventos:
+
+**Pré-condições:**
+
+* Estar cadastrado e logado no sistema.
+
+**Fluxo Principal:**
+
+* Estudante-Caronista seleciona "Buscar Carona".
+* Insere informações do destino e horário preferido.
+* Sistema lista caronas disponíveis.
+* Escolhe uma carona e solicita a reserva.
+
+**Pós-condições:**
+
+* Estudante-Motorista é notificado sobre a solicitação.
+
+### Caso de Uso 3: Aceitar/Recusar Solicitação de Carona
+
+Ator Principal: Estudante-Motorista
+
+Fluxo de Eventos:
+
+**Pré-condições:**
+
+* Ter recebido uma solicitação de carona.
+
+**Fluxo Principal:**
+
+* Estudante-Motorista analisa a solicitação.
+* Decide aceitar ou recusar.
+* Se aceitar, tarifa é processada e detalhes são confirmados para ambos os usuários.
+
+**Pós-condições:**
+
+* Se aceito, a carona é marcada. Se recusado, Estudante-Caronista é notificado.
 
 ### Requisitos de desempenho 
 
