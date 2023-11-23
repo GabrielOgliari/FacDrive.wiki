@@ -300,7 +300,7 @@ O documento anexado apresenta um diagrama BPMN. Apesar de não ser tradicionalme
 ![image](https://github.com/GabrielOgliari/AbexII/assets/135643864/64f761c7-2a51-48c8-9cbf-8debe9bf7886)
 
 Diagrama de caso de uso
-![CASO DE USO APP (1)](https://github.com/GabrielOgliari/AbexII/assets/135766335/bc2c8a56-023d-48b7-bcf6-90553fc721cc)
+![CASO DE USO APP (2)](https://github.com/GabrielOgliari/AbexII/assets/135766335/acdb7ba1-b770-4168-834b-784a4ca1aa45)
 
 Modelo Conceitual
 ![WhatsApp Image 2023-11-23 at 19 11 12](https://github.com/GabrielOgliari/AbexII/assets/125907742/9b329d20-ddde-4c84-bc4d-f8b699528b68)
