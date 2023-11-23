@@ -299,6 +299,9 @@ O documento anexado apresenta um diagrama BPMN. Apesar de não ser tradicionalme
 
 ![image](https://github.com/GabrielOgliari/AbexII/assets/135643864/64f761c7-2a51-48c8-9cbf-8debe9bf7886)
 
+Diagrama de caso de uso
+![CASO DE USO APP](https://github.com/GabrielOgliari/AbexII/assets/135766335/4b57a82e-2e82-4ea0-9851-e3d3b778565b)
+
 # Referências 
 IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications. 
 
