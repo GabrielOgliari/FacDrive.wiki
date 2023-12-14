@@ -306,6 +306,7 @@ Modelo Conceitual
 ![WhatsApp Image 2023-11-23 at 19 11 12](https://github.com/GabrielOgliari/AbexII/assets/125907742/9b329d20-ddde-4c84-bc4d-f8b699528b68)
 
 Mockups
+
 https://www.figma.com/file/3SKgzht9TJzti9qCaqSyuy/Untitled?type=design&node-id=0-1&mode=design
 
 
